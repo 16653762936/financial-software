@@ -1,0 +1,17 @@
+# 会计记账软件依赖包
+
+# 界面美化
+# ttkbootstrap 提供现代化的界面样式
+ttkbootstrap
+
+# 图表绘制
+# matplotlib 用于绘制统计图表
+matplotlib
+
+# Excel支持（可选）
+# openpyxl 用于Excel文件的导入导出
+openpyxl
+
+# 打包工具
+# pyinstaller 用于打包成可执行文件
+pyinstaller
